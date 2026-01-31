@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+@plugin "@tailwindcss/typography";
+
+@source "../src/**/*.rs";
+
+@plugin "./daisyui.mjs" {
+  themes: emerald --default, forest --prefersdark;
+}
+
+@font-face {
+  font-family: "Baloo";
+  src: url("/fonts/Baloo-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body.homepage {
+  min-height: 100vh;
+  background-size: 100% 100%;
+background-position: 0px 0px,0px 0px,0px 0px,0px 0px,0px 0px;
+background-image: radial-gradient(49% 81% at 45% 47%, #ffe20345 0%, #073aff00 100%),radial-gradient(113% 91% at 17% -2%, #3d8d44ff 1%, #ff000000 99%),radial-gradient(142% 91% at 83% 7%, #32e28fff 1%, #ff000000 99%),radial-gradient(142% 91% at -6% 74%, #e4ff28ff 1%, #6ac45100 99%),radial-gradient(142% 91% at 111% 84%, #ffc600ff 0%, #405620ff 100%);
+}
+
+#logo {
+  @apply text-base-100;
+  font-family: Baloo, system-ui, sans-serif;
+}
